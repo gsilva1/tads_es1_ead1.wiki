@@ -27,7 +27,7 @@ uma boa solução seria|**implementar um sistema PDV para ser mais transparente 
 Nome|Descrição|Responsabilidades
 -----|------|---------
 _Comprador_ |_Parte em que irá até o supermercado comprar os produtos e levá-los até o caixa_|_Levar até o caixa apenas produtos com código de barra e não violados além de acompanhar o valor total da compra no monitor interligado ao PDV_ 
-_Vendedor_ |_Parte em que irá até o supermercado comprar os produtos e levá-los até o caixa_|_Levar até o caixa apenas produtos com código de barra e não violados além de acompanhar o valor total da compra no monitor interligado ao PDV_ 
+_Vendedor_ |_Parte em que irá vender para os compradores os produtos, inserindo eles no sistema PDV_|_Garantir que todos os produtos passarão pelo PDV, auxiliando assim o comprador a concretizar a compra do que deseja._ 
 
 ### Time de Desenvolvimento
 
