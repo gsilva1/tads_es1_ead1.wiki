@@ -33,7 +33,8 @@ _Vendedor_ |_Parte em que irá vender para os compradores os produtos, inserindo
 
 Nome|Descrição|Responsabilidades
 -----|------|---------
-_Nome do tipo da Parte Interessada_ |_Breve descrição da parte interessada_|_Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc._ 
+_Stakeholder_ |_Membro da equipe por se relacionar direto com o cliente_|_Deverá trocar informações relevantes sobre o custos e funcionalidades do sistema diretamente com o cliente._ 
+_Programador_ |_Membro da equipe para desenvolver as funcionalidades do sistema_|_Deverá trocar informações relevantes sobre o custos e funcionalidades do sistema diretamente com o cliente._ 
 
 
 
