@@ -11,14 +11,12 @@ A visão do sistema documenta o ambiente geral de processos desenvolvidos para o
 O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 
 ## 2. Descrição do Problema  
-<sub>_Fornece uma declaração resumida do problema a ser resolvido por este projeto._</sub>  
-
 
 O problema de|**DESCREVER O PROBLEMA** 
 -------------|-------------------------------------
-afeta|**OS INTERESSADOS AFETADOS PELO PROBLEMA**  
-cujo impacto é|**QUAL É O IMPACTO DO PROBLEMA?** 
-uma boa solução seria|**LISTE ALGUNS DOS BENEFÍCIOS CHAVES DESSA SOLUÇÃO**
+afeta|**os compradores e vendedores**  
+cujo impacto é|**intransparência na venda direto no caixa** 
+uma boa solução seria|**implementar um sistema PDV para ser mais transparente com os valores das vendas**
 
 
 ## 3. Definição das Partes Interessadas  
