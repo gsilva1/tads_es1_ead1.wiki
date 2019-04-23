@@ -26,7 +26,7 @@ uma boa solução seria|**implementar um sistema PDV para ser mais transparente 
 
 Nome|Descrição|Responsabilidades
 -----|------|---------
-_Nome do tipo da Parte Interessada_ |_Breve descrição da parte interessada_|_Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc._ 
+_Comprador_ |_Parte em que irá até o supermercado comprar os produtos e levá-los até o caixa_|_Levar até o caixa apenas produtos com código de barra e não violados além de acompanhar o valor total da compra no monitor interligado ao PDV_ 
 
 ### Time de Desenvolvimento
 
